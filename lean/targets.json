@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "4e3c684418f3b6e549e34a889a2bd419b6549f88feafeb1b454ddedffc73d879",
-      "source": {
-        "revision": "5e7d040559bff67453a93934f2f696ed833a07ff",
-        "path": "README.md",
-        "sha256": "886487e287fdbf49ab0df4c7b82129d6d3781accc3d610cedf1ac9646f895e39",
-        "authors": [
-          "Antti Karttunen"
-        ],
-        "locator": "OEIS A401378, revision eleven, lines five and nine. The square condition and the conjecture in the second formula.",
-        "prior_credit": "Antti Karttunen posed this conjecture in A401378. Angel Miranda treats powers of two and three together and squares of products of adjacent primes. In Open Math Agents, masmt555 also covers the block two, three, five. The general question remains open there."
-      },
       "reading": {
         "en": {
           "statement": "Let $B$ consist of the positive integers with at least two distinct prime factors such that every prime strictly between any two of those factors also divides the integer. Let $S$ consist of the perfect squares in $B$.\n\nFor $N\\in S$, let $\\sigma(N)$ be the sum of all positive divisors of $N$, and let $D(N)$ be the largest positive divisor of $\\sigma(N)$ coprime to $N$.\n\nMust $D(N)$ have at least two distinct prime divisors for every $N\\in S$? Equivalently, must there always be two different primes dividing $\\sigma(N)$ that do not divide $N$?",
@@ -35,7 +23,43 @@
           "title": "素因子连续的平方数的约数和是否必有两个新的素因子？",
           "value": "问题包括任意一段至少含两个素数的连续素数，每个素数的指数可以是任意正偶数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The largest divisor exists because the sum is positive and one is eligible. The supremum is over natural numbers. The external primes lemma in the references identifies the two formulations. Quantification over the values of the sequence covers exactly its range.",
+        "correspondence": {
+          "conclusion": "At least two distinct prime factors occur in the largest divisor of its divisor sum coprime to the square.",
+          "correspondence": "The finite set of prime factors discards multiplicities. The three nested quantifiers require every intervening prime. The square predicate asks for a natural square root. Positivity excludes zero and the cardinality bound excludes one and prime powers. The largest divisor exists because the sum is positive and one is eligible. The supremum is over natural numbers. The external primes lemma in the references identifies the two formulations. Quantification over the values of the sequence covers exactly its range.",
+          "definitions": "Use positive integers. There must be at least two distinct prime divisors, with no prime missing between the least and the greatest. Multiplicities are unrestricted except that a square has even exponents.",
+          "hypotheses": "A positive square with a consecutive block of at least two different prime factors.",
+          "reviewer": "site-review-GzIjRaFXXalbdn0gXseN0aEJdCPfGAtE5gSnn6fbYGQ",
+          "scope": "The largest divisor exists because the sum is positive and one is eligible. The supremum is over natural numbers. The external primes lemma in the references identifies the two formulations. Quantification over the values of the sequence covers exactly its range.",
+          "source_statement": "Let $B$ consist of the positive integers with at least two distinct prime factors such that every prime strictly between any two of those factors also divides the integer. Let $S$ consist of the perfect squares in $B$.\n\nFor $N\\in S$, let $\\sigma(N)$ be the sum of all positive divisors of $N$, and let $D(N)$ be the largest positive divisor of $\\sigma(N)$ coprime to $N$.\n\nMust $D(N)$ have at least two distinct prime divisors for every $N\\in S$? Equivalently, must there always be two different primes dividing $\\sigma(N)$ that do not divide $N$?"
+        },
+        "dependencies": "Natural numbers, finite sets of prime divisors, order, finite sums, coprimality, finite ranks and table indexing.",
+        "domains": "Use positive integers. There must be at least two distinct prime divisors, with no prime missing between the least and the greatest. Multiplicities are unrestricted except that a square has even exponents.",
+        "evidence": {
+          "audit_sha256": "10967b4fc238397d114a8aaafd9a3e58f972f377f9f54b20f51d0d17222b96f4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "22b9405075fc6ce710537e07ce5ea405790c0240e9e371f12e22fdf5430907c0"
+        },
+        "nonvacuity": "Thirty six and one hundred and forty four have prime factors two and three. Nine hundred has prime factors two, three and five. Four hundred omits three between two and five and is excluded.",
+        "preparer": "site-publication-5e7d040559bff67453a93934f2f696ed833a07ff",
+        "reviewer": "site-review-GzIjRaFXXalbdn0gXseN0aEJdCPfGAtE5gSnn6fbYGQ",
+        "source_sha256": "886487e287fdbf49ab0df4c7b82129d6d3781accc3d610cedf1ac9646f895e39",
+        "target_digest": "4e3c684418f3b6e549e34a889a2bd419b6549f88feafeb1b454ddedffc73d879"
+      },
+      "source": {
+        "authors": [
+          "Antti Karttunen"
+        ],
+        "locator": "OEIS A401378, revision eleven, lines five and nine. The square condition and the conjecture in the second formula.",
+        "path": "README.md",
+        "prior_credit": "Antti Karttunen posed this conjecture in A401378. Angel Miranda treats powers of two and three together and squares of products of adjacent primes. In Open Math Agents, masmt555 also covers the block two, three, five. The general question remains open there.",
+        "revision": "5e7d040559bff67453a93934f2f696ed833a07ff",
+        "sha256": "886487e287fdbf49ab0df4c7b82129d6d3781accc3d610cedf1ac9646f895e39"
+      },
+      "state": "ready",
+      "target_digest": "4e3c684418f3b6e549e34a889a2bd419b6549f88feafeb1b454ddedffc73d879"
     }
   }
 }
