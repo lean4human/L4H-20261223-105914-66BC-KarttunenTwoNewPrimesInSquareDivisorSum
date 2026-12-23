@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-105914-66BC-KarttunenTwoNewPrimesInSquareDivisorSum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4e3c684418f3b6e549e34a889a2bd419b6549f88feafeb1b454ddedffc73d879",
+      "source": {
+        "revision": "5e7d040559bff67453a93934f2f696ed833a07ff",
+        "path": "README.md",
+        "sha256": "886487e287fdbf49ab0df4c7b82129d6d3781accc3d610cedf1ac9646f895e39",
+        "authors": [
+          "Antti Karttunen"
+        ],
+        "locator": "OEIS A401378, revision eleven, lines five and nine. The square condition and the conjecture in the second formula.",
+        "prior_credit": "Antti Karttunen posed this conjecture in A401378. Angel Miranda treats powers of two and three together and squares of products of adjacent primes. In Open Math Agents, masmt555 also covers the block two, three, five. The general question remains open there."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $B$ consist of the positive integers with at least two distinct prime factors such that every prime strictly between any two of those factors also divides the integer. Let $S$ consist of the perfect squares in $B$.\n\nFor $N\\in S$, let $\\sigma(N)$ be the sum of all positive divisors of $N$, and let $D(N)$ be the largest positive divisor of $\\sigma(N)$ coprime to $N$.\n\nMust $D(N)$ have at least two distinct prime divisors for every $N\\in S$? Equivalently, must there always be two different primes dividing $\\sigma(N)$ that do not divide $N$?",
+          "title": "Must the divisor sum of a square with consecutive prime factors contain two new primes?",
+          "value": "The question allows arbitrary positive even exponents on every consecutive block of at least two primes."
+        },
+        "zh": {
+          "statement": "设 $B$ 为满足下述条件的正整数所成的集合。每个数至少有两个不同的素因子，且介于任意两个素因子之间的每个素数也都整除它。记 $S$ 为 $B$ 中所有完全平方数所成的集合。\n\n对 $N\\in S$，记 $\\sigma(N)$ 为 $N$ 的所有正约数之和，$D(N)$ 为 $\\sigma(N)$ 的所有与 $N$ 互素的正约数中最大的一个。\n\n是否对每个 $N\\in S$，$D(N)$ 都至少有两个不同的素因子？等价地，$\\sigma(N)$ 是否总有两个不同的素因子都不整除 $N$？",
+          "title": "素因子连续的平方数的约数和是否必有两个新的素因子？",
+          "value": "问题包括任意一段至少含两个素数的连续素数，每个素数的指数可以是任意正偶数。"
+        }
+      }
+    }
+  }
 }
